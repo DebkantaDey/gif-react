@@ -1,0 +1,27 @@
+{
+  "login": {
+    "success": "Login successful",
+    "error": "Login failed",
+    "unauthenticated": "Unauthenticated"
+  },
+  "register": {
+    "success": "Registration successful",
+    "error": "Registration failed"
+  },
+  "payment": {
+    "success": "Payment successful",
+    "error": "Payment failed"
+  },
+  "common": {
+    "success": "Operation successful",
+    "error": "Operation failed",
+    "delete": "Successfully deleted",
+    "update": "Successfully updated",
+    "save": "Successfully saved",
+    "loading": "Please wait...",
+    "required": "This field is required",
+    "invalid": "Invalid input",
+    "networkError": "Network error",
+    "sessionExpired": "Session expired"
+  }
+}

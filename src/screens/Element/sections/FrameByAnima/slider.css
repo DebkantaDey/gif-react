@@ -1,0 +1,57 @@
+.slick-prev,
+.slick-next {
+    font-size: 0;
+    line-height: 0;
+    position: absolute;
+    top: -10%;
+    display: block;
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    transform: translate(0, -50%);
+    cursor: pointer;
+    color: #F25822;
+    border: none;
+    outline: none;
+    /* background: rgba(239, 78, 40, 0.1); */
+    border-radius: 50%;
+    z-index: 1;
+}
+
+.slick-prev {
+    left: 3px;
+}
+
+.slick-next {
+    left: 40px;
+}
+
+/* .slick-prev:hover,
+.slick-next:hover {
+    background: rgba(239, 78, 40, 0.2);
+} */
+
+.slick-prev:before,
+.slick-next:before {
+    font-family: 'slick';
+    font-size: 20px;
+    line-height: 1;
+    opacity: 1;
+    color: #F25822;
+}
+
+.slick-prev:hover, .slick-prev:focus, .slick-next:hover, .slick-next:focus {
+    color: #F25822 !important;
+    outline: none;
+    background: transparent;
+}
+
+
+
+.slick-dots {
+    bottom: -25px;
+}
+
+.slick-dots li button:before {
+    font-size: 8px;
+}

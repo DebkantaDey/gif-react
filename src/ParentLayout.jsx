@@ -1,0 +1,12 @@
+import React from 'react'
+import Header from './screens/parent/Header'
+import { Outlet } from 'react-router-dom'
+
+export default function ParentLayout() {
+  return (
+    <>
+    <Header/>
+    <Outlet/>
+    </>
+  )
+}
